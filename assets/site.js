@@ -91,6 +91,25 @@
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
     targets.concat(imgs, groups, nums).forEach(function (el) { io.observe(el); });
+    // Safety net: anything already scrolled past is revealed, even if a fast fling skipped the observer
+    var pending = targets.concat(imgs, groups, nums), sweepQueued = false;
+    function sweep() {
+      sweepQueued = false;
+      var vh = window.innerHeight;
+      pending = pending.filter(function (el) {
+        if (el.getBoundingClientRect().top < vh) {
+          el.classList.add('in');
+          if (nums.indexOf(el) > -1) countUp(el);
+          io.unobserve(el);
+          return false;
+        }
+        return true;
+      });
+      if (!pending.length) window.removeEventListener('scroll', queueSweep);
+    }
+    function queueSweep() { if (!sweepQueued) { sweepQueued = true; setTimeout(sweep, 160); } }
+    window.addEventListener('scroll', queueSweep, { passive: true });
+    window.addEventListener('load', function () { setTimeout(sweep, 400); });
   } else {
     targets.concat(imgs, groups).forEach(function (el) { el.classList.add('in'); });
     nums.forEach(function (el) { el.classList.add('swept'); });
@@ -140,6 +159,23 @@
     });
   });
 
+  // Wipe-reveal photos start loading well before they reach the screen
+  if ('IntersectionObserver' in window) {
+    var pio = new IntersectionObserver(function (en) {
+      en.forEach(function (e) { if (e.isIntersecting) { e.target.querySelectorAll('img[loading="lazy"]').forEach(function (i) { i.loading = 'eager'; }); pio.unobserve(e.target); } });
+    }, { rootMargin: '900px 0px' });
+    document.querySelectorAll('[data-img-reveal], .story__stage').forEach(function (el) { pio.observe(el); });
+  }
+
+  // Marquee photos load just before they scroll into view
+  var mqImgs = document.querySelectorAll('.marquee img');
+  if (mqImgs.length && 'IntersectionObserver' in window) {
+    var mio = new IntersectionObserver(function (en) {
+      if (en[0].isIntersecting) { mqImgs.forEach(function (i) { i.loading = 'eager'; }); mio.disconnect(); }
+    }, { rootMargin: '600px 0px' });
+    mio.observe(document.querySelector('.marquee'));
+  }
+
   // Marquee pauses when offscreen to save battery
   var mq = document.querySelector('.marquee');
   if (mq && 'IntersectionObserver' in window) {
@@ -154,9 +190,9 @@
     var words = h1.textContent.trim().split(/\s+/);
     h1.setAttribute('aria-label', h1.textContent.trim());
     h1.innerHTML = words.map(function (w, i) {
-      return '<span class="w" aria-hidden="true"><span style="--i:' + i + '">' + w + '</span></span>';
+      return '<span class="w" aria-hidden="true" style="--i:' + i + '">' + w + '</span>';
     }).join(' ');
-    h1.classList.add('split');
+    h1.classList.add('words');
   }
 
   // ---------- Compare slider ----------
