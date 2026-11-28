@@ -127,6 +127,9 @@ figcaption{font-family:var(--display);font-size:.9rem;color:var(--steel);margin-
 .roster .name{font-family:var(--display);font-weight:750;font-size:1.3rem;font-stretch:112%;display:block;line-height:1.2}
 .roster .role{color:var(--steel);font-size:1.05rem}
 .lead-list .name{font-size:1.6rem}
+.subteams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gut);margin-top:48px}
+.subteam h3{border-top:4px solid var(--ink);padding-top:16px;margin-bottom:4px}
+.subteams .roster{grid-template-columns:1fr}
 .mentors{display:grid;grid-template-columns:1fr 1fr;gap:var(--gut)}
 .mentor{border-top:4px solid var(--ink);padding-top:20px}
 .goals{counter-reset:none;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:20px 40px}
@@ -223,7 +226,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 
 /* Responsive */
 @media (max-width:960px){
-  .hero-grid,.split,.cta-band,.section-head,.event,.foot-grid,.mentors,.specs{grid-template-columns:1fr}
+  .subteams,.hero-grid,.split,.cta-band,.section-head,.event,.foot-grid,.mentors,.specs{grid-template-columns:1fr}
   .split.rev .split-media{order:0}
   .tiers{grid-template-columns:1fr 1fr}
   .tier:nth-child(2){border-right:0}
