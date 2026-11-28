@@ -358,7 +358,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .marquee:hover .marquee__track,.marquee.paused .marquee__track{animation-play-state:paused}
 .marquee__group{display:flex;gap:16px;padding:0 8px;margin:0;list-style:none}
 .marquee__group li{flex:0 0 auto}
-.marquee__group img{height:clamp(160px,18vw,240px);width:auto;border-radius:6px;object-fit:cover;aspect-ratio:4/3}
+.marquee__group img{height:clamp(160px,18vw,240px)!important;width:auto;border-radius:6px;object-fit:cover;aspect-ratio:4/3}
 @keyframes marquee{to{transform:translateX(-50%)}}
 
 /* Game plan phases */
