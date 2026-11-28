@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Robot | Iconic 21868</title>
 <meta name="description" content="How Iconic 21868 designs, builds and codes its FIRST Tech Challenge robots, from DECODE to BIOBUZZ.">
@@ -24,6 +25,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><i></i></div>
 <div class="notice"><div class="wrap"><span>Now building for BIOBUZZ, the 2026 to 2027 FIRST Tech Challenge season.</span> <a href="https://www.instagram.com/iconic21868/" rel="noopener">Follow the build on Instagram</a></div></div>
 <header class="site-head">
   <div class="wrap">
@@ -38,7 +40,7 @@
   <div class="wrap">
     <h1>The Robot</h1>
     <p class="lede">Every Iconic robot is designed, built, wired, coded and driven by students. We iterate fast and test constantly, prioritizing reliability, agility and scoring consistency.</p>
-    <nav class="jump" aria-label="On this page"><a href="#biobuzz">BIOBUZZ</a><a href="#decode">DECODE robot</a><a href="#subsystems">Subsystems</a><a href="#code">Code</a><a href="#gallery">Build photos</a></nav>
+    <nav class="jump" aria-label="On this page"><a href="#biobuzz">BIOBUZZ</a><a href="#decode">DECODE robot</a><a href="#gameplan">Game plan</a><a href="#evolution">Evolution</a><a href="#subsystems">Subsystems</a><a href="#code">Code</a><a href="#gallery">Build photos</a></nav>
   </div>
 </section>
 <section class="section alu" id="biobuzz">
@@ -50,7 +52,7 @@
       <p>Pollen behaves a lot like last season's artifacts, so our launcher and intake experience carries straight over. We will post our design, iterations and code here as the robot comes together.</p>
       <p><a class="more" href="https://www.instagram.com/iconic21868/" rel="noopener">Follow the build on Instagram</a></p>
     </div>
-    <div class="split-media"><figure><img src="assets/img/build-session-1600.webp" srcset="assets/img/build-session-800.webp 800w, assets/img/build-session-1600.webp 1125w" sizes="(max-width: 960px) 100vw, 50vw" width="1125" height="1500" alt="Team members and a mentor assemble the robot on the floor while a student works on a laptop" loading="lazy" decoding="async"><figcaption>A build session at home, January 2026</figcaption></figure></div>
+    <div data-img-reveal class="split-media"><figure><img src="assets/img/build-session-1600.webp" srcset="assets/img/build-session-800.webp 800w, assets/img/build-session-1600.webp 1125w" sizes="(max-width: 960px) 100vw, 50vw" width="1125" height="1500" alt="Team members and a mentor assemble the robot on the floor while a student works on a laptop" loading="lazy" decoding="async"><figcaption>A build session at home, January 2026</figcaption></figure></div>
   </div>
 </section>
 <section class="section" id="decode">
@@ -62,8 +64,53 @@
     </div>
     <ol class="iters"><li><span class="v">V1</span><div><h3>Concept Prototype</h3><p>A small, lightweight push bot with a simple intake.</p></div></li><li><span class="v">V2</span><div><h3>Working Prototype</h3><p>A rubber band catapult launcher, inspired by the AndyMark starter bot.</p></div></li><li><span class="v">V3</span><div><h3>Structural Upgrade</h3><p>A compact catapult that dropped the rubber bands.</p></div></li><li><span class="v">V4</span><div><h3>Structural Upgrade</h3><p>A refined catapult. The motors overheated and the intake was unreliable, which pushed us to rethink.</p></div></li><li><span class="v">V5</span><div><h3>Competition Robot</h3><p>A goBILDA gecko wheel launcher that holds three artifacts, fed by a rubber band and gear intake.</p></div></li></ol>
     <div class="split glance">
-      <div><h3>At a Glance</h3><table class="spec-table"><tbody><tr><th scope="row">Season</th><td>2025 to 2026, DECODE presented by RTX</td></tr><tr><th scope="row">Versions built</th><td>Five, from push bot to competition robot</td></tr><tr><th scope="row">Drivetrain</th><td>Mecanum, four goBILDA 5203 motors</td></tr><tr><th scope="row">Launcher</th><td>goBILDA gecko wheels with two calibrated shot modes</td></tr><tr><th scope="row">Capacity</th><td>Three artifacts</td></tr><tr><th scope="row">Intake</th><td>Vertically staged, driven by rubber bands and gears</td></tr><tr><th scope="row">Controller</th><td>REV Control Hub</td></tr><tr><th scope="row">Autonomous</th><td>Time-based routines built from reusable move functions</td></tr></tbody></table></div>
-      <div class="split-media"><figure><img src="assets/img/robot-field-1600.webp" srcset="assets/img/robot-field-1600.webp 338w" sizes="(max-width: 960px) 100vw, 40vw" width="338" height="354" alt="The robot with its 21868 number plate on the competition field" loading="lazy" decoding="async"><figcaption>The competition robot on the field</figcaption></figure></div>
+      <div><h3>At a Glance</h3><table class="spec-table"><tbody><tr><th scope="row">Season</th><td>2025 to 2026, DECODE presented by RTX</td></tr><tr><th scope="row">Versions built</th><td>Five, from push bot to competition robot</td></tr><tr><th scope="row">Drivetrain</th><td>Mecanum, four goBILDA 5203 motors</td></tr><tr><th scope="row">Launcher</th><td>goBILDA gecko wheels on Yellow Jacket motors, two shot modes</td></tr><tr><th scope="row">Capacity</th><td>Three artifacts</td></tr><tr><th scope="row">Intake</th><td>Vertically staged, driven by rubber bands and gears</td></tr><tr><th scope="row">Controller</th><td>REV Control Hub</td></tr><tr><th scope="row">Autonomous</th><td>Time-based routines built from reusable move functions</td></tr></tbody></table></div>
+      <div data-img-reveal class="split-media"><figure><img src="assets/img/robot-field-1600.webp" srcset="assets/img/robot-field-1600.webp 338w" sizes="(max-width: 960px) 100vw, 40vw" width="338" height="354" alt="The robot with its 21868 number plate on the competition field" loading="lazy" decoding="async"><figcaption>The competition robot on the field</figcaption></figure></div>
+    </div>
+  </div>
+</section>
+<section class="section alu" id="gameplan">
+  <div class="wrap">
+    <div class="section-head"><h2>Game Plan</h2><p class="lede muted">How we played each phase of a DECODE match.</p></div>
+    <ol class="phases">
+      <li><span class="phase-time">First 30 seconds</span><h3>Autonomous</h3><p>From the close start, the robot backs up, launches the three artifacts it starts with, then drives backward with the intake running to sweep up a full row in one pass. It repeats this for the remaining rows. From the far start, it drives out of the launch zone.</p></li>
+      <li><span class="phase-time">Driver control</span><h3>TeleOp</h3><p>We score as many artifacts as possible that match the pattern on the obelisk, keeping the intake running and shooting quickly so there is little idle time between collecting and launching.</p></li>
+      <li><span class="phase-time">Final seconds</span><h3>Endgame</h3><p>We switch from scoring to parking in the base zone for endgame points, leaving room for our alliance partner when needed.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="section" id="evolution">
+  <div class="wrap">
+    <div class="section-head"><h2>How Each System Evolved</h2><p class="lede muted">Pick a system to see what changed between versions and why.</p></div>
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="Robot systems">
+        <button role="tab" id="tab-intake" aria-controls="panel-intake" aria-selected="true">Intake</button>
+        <button role="tab" id="tab-launcher" aria-controls="panel-launcher" aria-selected="false" tabindex="-1">Launcher</button>
+        <button role="tab" id="tab-drive" aria-controls="panel-drive" aria-selected="false" tabindex="-1">Drivetrain</button>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="panel-intake" aria-labelledby="tab-intake">
+        <ol class="evo">
+          <li><b>V1</b><h3>Hook Intake</h3><p>Bent aluminum on a servo. It was unreliable.</p></li>
+          <li><b>V2 and V3</b><h3>Human Player Intake</h3><p>A scoop that fed the catapult by hand. Artifacts often fell out.</p></li>
+          <li><b>V4</b><h3>Compliant Intake</h3><p>A bar of AndyMark compliant wheels and cut zip ties. It was hard to maneuver.</p></li>
+          <li><b>V5</b><h3>Rubber Bands and Gears</h3><p>Geared rollers with rubber band compression columns, linked by chain. Fewer jams and steadier feeding.</p></li>
+        </ol>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="panel-launcher" aria-labelledby="tab-launcher" hidden>
+        <ol class="evo">
+          <li><b>V1</b><h3>Compliant Launcher</h3><p>Two AndyMark compliant wheels. Too weak to score reliably.</p></li>
+          <li><b>V2</b><h3>Rubber Band Catapult</h3><p>A catapult arm powered by rubber bands. The bands broke easily.</p></li>
+          <li><b>V3 and V4</b><h3>Catapult Launcher</h3><p>A rubber band free catapult. Motors overheated and it could only launch two artifacts at once.</p></li>
+          <li><b>V5</b><h3>Gecko Wheel Launcher</h3><p>Two goBILDA gecko wheels on high power Yellow Jacket motors, holding three artifacts with two calibrated shot modes.</p></li>
+        </ol>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="panel-drive" aria-labelledby="tab-drive" hidden>
+        <ol class="evo">
+          <li><b>V1 and V2</b><h3>Basic Frame</h3><p>Minimal reinforcement and a lot of twisting under load.</p></li>
+          <li><b>V3</b><h3>Cross Bracing</h3><p>Added cross supports that made the frame much stiffer.</p></li>
+          <li><b>V4 and V5</b><h3>Balanced and Protected</h3><p>Weight redistributed, battery moved low and centered, and fewer collision risks.</p></li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
@@ -106,7 +153,7 @@
         </ul>
       </div>
     </div>
-    <figure class="wide-fig"><img src="assets/img/code-session-1600.webp" srcset="assets/img/code-session-800.webp 800w, assets/img/code-session-1600.webp 1500w" sizes="(max-width: 1240px) 100vw, 1200px" width="1500" height="1125" alt="Two team members test code on a laptop next to the robot" loading="lazy" decoding="async"><figcaption>Testing code on the robot, November 2025</figcaption></figure>
+    <figure class="wide-fig" data-img-reveal><img src="assets/img/code-session-1600.webp" srcset="assets/img/code-session-800.webp 800w, assets/img/code-session-1600.webp 1500w" sizes="(max-width: 1240px) 100vw, 1200px" width="1500" height="1125" alt="Two team members test code on a laptop next to the robot" loading="lazy" decoding="async"><figcaption>Testing code on the robot, November 2025</figcaption></figure>
   </div>
 </section>
 <section class="section alu" id="gallery">
