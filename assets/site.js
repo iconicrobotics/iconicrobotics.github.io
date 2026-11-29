@@ -45,7 +45,11 @@
     '.alloc li', '.faq details', '.gallery a', '.timeline li', '.contact-card', '.wide-fig',
     '.phases li', '.speakers li', '.tabs', '.funding', '.cta-band > *', '.spec-table tr'
   ].join(',');
-  var targets = Array.prototype.slice.call(document.querySelectorAll(revealSel));
+  var vh0 = window.innerHeight;
+  // Content already on screen at load shows right away, only content below the fold animates in
+  var targets = Array.prototype.slice.call(document.querySelectorAll(revealSel)).filter(function (el) {
+    return el.getBoundingClientRect().top > vh0 * 0.92;
+  });
   targets.forEach(function (el) {
     var i = 0, s = el;
     while ((s = s.previousElementSibling)) { if (s.matches && s.matches(revealSel)) i++; }
@@ -53,7 +57,7 @@
     el.classList.add('rv');
   });
   var imgs = Array.prototype.slice.call(document.querySelectorAll('[data-img-reveal]'));
-  var groups = Array.prototype.slice.call(document.querySelectorAll('.timeline, .iters, .alloc, .evo'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.timeline, .iters, .alloc, .evo, .chart'));
 
   // Count-up numbers with a color sweep
   var nums = Array.prototype.slice.call(document.querySelectorAll('.ledger b, .event-media.stats b, .reach b'));
@@ -252,7 +256,7 @@
   // ---------- Live FTCScout stats ----------
   var live = document.querySelectorAll('[data-live]');
   if (live.length && window.fetch) {
-    var KEY = 'iconic-live-2026', cached = null;
+    var SEASON = live[0].getAttribute('data-season') || '2026', KEY = 'iconic-live-' + SEASON, cached = null;
     try { cached = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
     function ord(n) { var s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
     function paint(d) {
@@ -275,7 +279,7 @@
       return { events: played.length, record: w + '-' + l + (t ? '-' + t : ''), rank: best < 999 ? ord(best) : 'n/a', avg: (Math.round(avg * 10) / 10).toString(), t: Date.now() };
     }
     if (cached && Date.now() - cached.t < 3600000) paint(cached);
-    else fetch('https://api.ftcscout.org/rest/v1/teams/21868/events/2026')
+    else fetch('https://api.ftcscout.org/rest/v1/teams/21868/events/' + SEASON)
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (list) {
         var d = list && summarize(list);
@@ -283,6 +287,17 @@
       })
       .catch(function () {});
   }
+
+  // ---------- Next event countdown ----------
+  document.querySelectorAll('[data-next]').forEach(function (el) {
+    var p = el.getAttribute('data-next').split('-');
+    var day = new Date(+p[0], +p[1] - 1, +p[2]);
+    var now = new Date(); now.setHours(0, 0, 0, 0);
+    var days = Math.round((day - now) / 86400000);
+    var c = el.querySelector('[data-count]');
+    if (days < 0) { el.hidden = true; return; }
+    if (c) c.textContent = days === 0 ? 'today' : days === 1 ? 'tomorrow' : 'in ' + days + ' days';
+  });
 
   // ---------- Search palette ----------
   var pal = document.querySelector('.palette');

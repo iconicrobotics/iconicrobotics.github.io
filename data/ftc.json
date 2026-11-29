@@ -1,0 +1,567 @@
+{
+ "team": 21868,
+ "generatedAt": "2026-11-29T12:54:28Z",
+ "seasons": [
+  {
+   "season": 2026,
+   "events": [
+    {
+     "code": "USCALACLS4",
+     "name": "SoCal - E - Scrimmage 3",
+     "type": "NonAdvancement",
+     "start": "2027-01-16",
+     "end": "2027-01-16",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": null,
+     "wins": null,
+     "losses": null,
+     "ties": null,
+     "played": 0,
+     "avgNp": null,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALACLS3",
+     "name": "SoCal - E - Scrimmage 2",
+     "type": "NonAdvancement",
+     "start": "2026-12-05",
+     "end": "2026-12-05",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": null,
+     "wins": null,
+     "losses": null,
+     "ties": null,
+     "played": 0,
+     "avgNp": null,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALACLS2",
+     "name": "SoCal - E - Scrimmage 1",
+     "type": "NonAdvancement",
+     "start": "2026-11-07",
+     "end": "2026-11-07",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 1,
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 68.8,
+     "awards": [],
+     "matches": [
+      {
+       "id": 3,
+       "level": "Quals",
+       "series": 0,
+       "auto": 31,
+       "teleop": 36,
+       "total": 67,
+       "opp": 28
+      },
+      {
+       "id": 5,
+       "level": "Quals",
+       "series": 0,
+       "auto": 31,
+       "teleop": 38,
+       "total": 69,
+       "opp": 39
+      },
+      {
+       "id": 7,
+       "level": "Quals",
+       "series": 0,
+       "auto": 31,
+       "teleop": 38,
+       "total": 69,
+       "opp": 21
+      },
+      {
+       "id": 11,
+       "level": "Quals",
+       "series": 0,
+       "auto": 31,
+       "teleop": 38,
+       "total": 69,
+       "opp": 29
+      },
+      {
+       "id": 15,
+       "level": "Quals",
+       "series": 0,
+       "auto": 31,
+       "teleop": 39,
+       "total": 70,
+       "opp": 45
+      }
+     ]
+    },
+    {
+     "code": "USCALACLS1",
+     "name": "SoCal - E - Scrimmage 0",
+     "type": "NonAdvancement",
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 5,
+     "wins": 3,
+     "losses": 1,
+     "ties": 0,
+     "played": 4,
+     "avgNp": 38.25,
+     "awards": [],
+     "matches": [
+      {
+       "id": 1,
+       "level": "Quals",
+       "series": 0,
+       "auto": 3,
+       "teleop": 8,
+       "total": 11,
+       "opp": 26
+      },
+      {
+       "id": 4,
+       "level": "Quals",
+       "series": 0,
+       "auto": 20,
+       "teleop": 11,
+       "total": 31,
+       "opp": 27
+      },
+      {
+       "id": 8,
+       "level": "Quals",
+       "series": 0,
+       "auto": 28,
+       "teleop": 25,
+       "total": 53,
+       "opp": 35
+      },
+      {
+       "id": 11,
+       "level": "Quals",
+       "series": 0,
+       "auto": 28,
+       "teleop": 30,
+       "total": 58,
+       "opp": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "season": 2025,
+   "events": [
+    {
+     "code": "USCALAPAQ2",
+     "name": "SoCal FTC Qualifier 6 - TPPA Sun",
+     "type": "Qualifier",
+     "start": "2026-02-15",
+     "end": "2026-02-15",
+     "venue": "The Aerospace Academy High School",
+     "city": "Palmdale",
+     "rank": 15,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 52,
+     "awards": [
+      {
+       "type": "Think",
+       "placement": 2
+      }
+     ],
+     "matches": []
+    },
+    {
+     "code": "USCALACLS2",
+     "name": "SoCal FTC Group E - Scrimmage 3",
+     "type": "Scrimmage",
+     "start": "2026-01-10",
+     "end": "2026-01-10",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 3,
+     "wins": 3,
+     "losses": 2,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 35.8,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALACLS3",
+     "name": "SoCal FTC Group E - Scrimmage 2",
+     "type": "Scrimmage",
+     "start": "2025-12-07",
+     "end": "2025-12-07",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 7,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 23.8,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM1",
+     "name": "SoCal FTC Group E - Scrimmage 1",
+     "type": "Scrimmage",
+     "start": "2025-11-15",
+     "end": "2025-11-15",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 8,
+     "wins": 2,
+     "losses": 2,
+     "ties": 1,
+     "played": 5,
+     "avgNp": 40.4,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALACLS",
+     "name": "SoCal FTC Group E - Scrimmage 0",
+     "type": "Scrimmage",
+     "start": "2025-11-08",
+     "end": "2025-11-08",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 11,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 33.6,
+     "awards": [],
+     "matches": []
+    }
+   ]
+  },
+  {
+   "season": 2024,
+   "events": [
+    {
+     "code": "USCALAPAQ",
+     "name": "SoCal ILT5 - Palmdale Saturday",
+     "type": "Qualifier",
+     "start": "2025-02-08",
+     "end": "2025-02-08",
+     "venue": "The Palmdale Aerospace Academy",
+     "city": "Palmdale",
+     "rank": 26,
+     "wins": 1,
+     "losses": 4,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 27.4,
+     "awards": [
+      {
+       "type": "Think",
+       "placement": 2
+      }
+     ],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM3",
+     "name": "SoCal FTC League E - Meet 3",
+     "type": "LeagueMeet",
+     "start": "2025-01-19",
+     "end": "2025-01-19",
+     "venue": "Webb Schools",
+     "city": "Claremont",
+     "rank": 2,
+     "wins": 4,
+     "losses": 1,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 39,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM2",
+     "name": "SoCal FTC League E - Meet 2",
+     "type": "LeagueMeet",
+     "start": "2024-12-08",
+     "end": "2024-12-08",
+     "venue": "Webb Schools",
+     "city": "Claremont",
+     "rank": 5,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 40.6,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM1",
+     "name": "SoCal FTC League E - Meet 1",
+     "type": "LeagueMeet",
+     "start": "2024-11-16",
+     "end": "2024-11-16",
+     "venue": "Webb Schools",
+     "city": "Claremont",
+     "rank": 4,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 32.6,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALACLS",
+     "name": "SoCal FTC League E - Meet 0",
+     "type": "Scrimmage",
+     "start": "2024-10-26",
+     "end": "2024-10-26",
+     "venue": "Webb Schools",
+     "city": "Claremont",
+     "rank": 7,
+     "wins": 1,
+     "losses": 4,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 15.4,
+     "awards": [],
+     "matches": []
+    }
+   ]
+  },
+  {
+   "season": 2023,
+   "events": [
+    {
+     "code": "USCALACMP1",
+     "name": "California SoCal FTC Championship",
+     "type": "Championship",
+     "start": "2024-03-09",
+     "end": "2024-03-09",
+     "venue": "Monrovia High School",
+     "city": "Monrovia",
+     "rank": 12,
+     "wins": 4,
+     "losses": 1,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 158.6,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALA4F2ELT1",
+     "name": "CA-SoCal FTC - ILT4 - PHS Sunday",
+     "type": "LeagueTournament",
+     "start": "2024-02-04",
+     "end": "2024-02-04",
+     "venue": "Perris High School",
+     "city": "Perris",
+     "rank": 13,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 78.2,
+     "awards": [
+      {
+       "type": "Connect",
+       "placement": 2
+      },
+      {
+       "type": "Winner",
+       "placement": 3
+      }
+     ],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM3",
+     "name": "CA-SoCal FTC League E - Meet 3",
+     "type": "LeagueMeet",
+     "start": "2024-01-14",
+     "end": "2024-01-14",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 6,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 81.6,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM2",
+     "name": "CA-SoCal FTC League E - Meet 2",
+     "type": "LeagueMeet",
+     "start": "2023-12-03",
+     "end": "2023-12-03",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 5,
+     "wins": 3,
+     "losses": 2,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 62.4,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM1",
+     "name": "CA-SoCal FTC League E - Meet 1",
+     "type": "LeagueMeet",
+     "start": "2023-11-11",
+     "end": "2023-11-11",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 5,
+     "wins": 3,
+     "losses": 2,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 51,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM0",
+     "name": "CA-SoCal FTC League E - Meet 0",
+     "type": "Scrimmage",
+     "start": "2023-10-29",
+     "end": "2023-10-29",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 6,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 27.4,
+     "awards": [],
+     "matches": []
+    }
+   ]
+  },
+  {
+   "season": 2022,
+   "events": [
+    {
+     "code": "USCALADBQ2",
+     "name": "CA-SoCal ILT 6 - Diamond Bar Sunday",
+     "type": "LeagueTournament",
+     "start": "2023-02-26",
+     "end": "2023-02-26",
+     "venue": "Diamond Bar High School",
+     "city": "Diamond Bar",
+     "rank": 7,
+     "wins": 3,
+     "losses": 2,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 119.2,
+     "awards": [
+      {
+       "type": "Promote",
+       "placement": 1
+      }
+     ],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM3",
+     "name": "CA-SoCal League E - Meet 3",
+     "type": "LeagueMeet",
+     "start": "2023-01-21",
+     "end": "2023-01-21",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 10,
+     "wins": 1,
+     "losses": 4,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 61.6,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM2",
+     "name": "CA-SoCal League E - Meet 2",
+     "type": "LeagueMeet",
+     "start": "2023-01-14",
+     "end": "2023-01-14",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 8,
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 59.8,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALAEM1",
+     "name": "CA-SoCal League E - Meet 1",
+     "type": "LeagueMeet",
+     "start": "2022-12-04",
+     "end": "2022-12-04",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": 11,
+     "wins": 1,
+     "losses": 4,
+     "ties": 0,
+     "played": 5,
+     "avgNp": 29.2,
+     "awards": [],
+     "matches": []
+    },
+    {
+     "code": "USCALACLS",
+     "name": "CA-SoCal League E - Meet 0",
+     "type": "Scrimmage",
+     "start": "2022-11-12",
+     "end": "2022-11-12",
+     "venue": "The Webb Schools",
+     "city": "Claremont",
+     "rank": null,
+     "wins": null,
+     "losses": null,
+     "ties": null,
+     "played": 0,
+     "avgNp": null,
+     "awards": [],
+     "matches": []
+    }
+   ]
+  }
+ ],
+ "sponsors": [
+  "Polaris Education Foundation"
+ ],
+ "rookieYear": 2022
+}
